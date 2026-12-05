@@ -1,0 +1,29 @@
+{
+  "modelo": "Regresión logística balanceada (PROVISORIO)",
+  "provisorio": true,
+  "sklearn_version": "1.9.1",
+  "linea_base": {
+    "precision": 0.6992,
+    "recall": 0.6092,
+    "f1": 0.6511,
+    "pr_auc": 0.6418
+  },
+  "elegido": {
+    "precision": 0.5494,
+    "recall": 0.7773,
+    "f1": 0.6438,
+    "pr_auc": 0.6595
+  },
+  "matriz_confusion": [
+    [
+      2184,
+      292
+    ],
+    [
+      102,
+      356
+    ]
+  ],
+  "umbral_decision": 0.5,
+  "n_prueba": 2934
+}

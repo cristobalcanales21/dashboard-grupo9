@@ -1,29 +1,28 @@
 {
-  "modelo": "Regresión logística balanceada (PROVISORIO)",
-  "provisorio": true,
-  "sklearn_version": "1.9.1",
+  "modelo": "Random Forest con PageValues {'modelo__class_weight': None, 'modelo__max_depth': 12, 'modelo__min_samples_leaf': 2, 'modelo__n_estimators': 300}",
+  "sklearn_version": "1.6.1",
   "linea_base": {
-    "precision": 0.6992,
-    "recall": 0.6092,
-    "f1": 0.6511,
+    "precision": 0.5808,
+    "recall": 0.7926,
+    "f1": 0.6704,
     "pr_auc": 0.6418
   },
   "elegido": {
-    "precision": 0.5494,
-    "recall": 0.7773,
-    "f1": 0.6438,
-    "pr_auc": 0.6595
+    "precision": 0.6143,
+    "recall": 0.7336,
+    "f1": 0.6687,
+    "pr_auc": 0.7357
   },
   "matriz_confusion": [
     [
-      2184,
-      292
+      2265,
+      211
     ],
     [
-      102,
-      356
+      122,
+      336
     ]
   ],
-  "umbral_decision": 0.5,
+  "umbral_decision": 0.3,
   "n_prueba": 2934
 }

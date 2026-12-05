@@ -4,7 +4,8 @@
 
 Aplicación Streamlit con gráficos Plotly que comunica el modelo de clasificación del grupo al **jefe/a de marketing digital** de una tienda en línea. Su objetivo es apoyar la decisión de **qué sesiones priorizar para un chat de retención**.
 
-- **Aplicación publicada:** _(pegar aquí la URL de Streamlit Community Cloud)_
+- **Aplicación publicada:** https://grupo9-intencion-compra.streamlit.app
+- **Código:** https://github.com/cristobalcanales21/dashboard-grupo9
 - **Datos:** Online Shoppers Purchasing Intention, UCI Machine Learning Repository (id 468), DOI [10.24432/C5F88Q](https://doi.org/10.24432/C5F88Q), licencia CC BY 4.0.
 
 ## Contenido del panel

@@ -297,14 +297,17 @@ with tab_contexto:
 # ---------------------------------------------------------------------------
 with tab_desempeno:
     elegido, base = metricas["elegido"], metricas["linea_base"]
-    st.subheader(f"Modelo elegido: {metricas['modelo']}")
+    nombre_modelo = str(metricas["modelo"]).split("{")[0].strip()
+    st.subheader(f"Modelo elegido: {nombre_modelo}")
     st.caption(f"Métricas de la clase *compra* sobre el conjunto de prueba ({miles(metricas['n_prueba'])} sesiones "
                f"no usadas en el entrenamiento), con umbral de decisión {num(UMBRAL_MODELO)}. "
-               "Bajo cada valor, diferencia con la línea base (árbol de decisión de profundidad 3).")
+               "Bajo cada valor, diferencia con la línea base del grupo.")
     m1, m2, m3, m4 = st.columns(4)
     for col, clave, nombre in [(m1, "recall", "Recall"), (m2, "precision", "Precisión"),
                                (m3, "f1", "F1"), (m4, "pr_auc", "PR-AUC")]:
-        col.metric(nombre, num(elegido[clave]), f"{elegido[clave] - base[clave]:+.2f}".replace(".", ","))
+        diferencia = round(elegido[clave] - base[clave], 2) + 0.0
+        col.metric(nombre, num(elegido[clave]), f"{diferencia:+.2f}".replace(".", ",").replace("+0,00", "0,00"),
+                   delta_color="off" if diferencia == 0 else "normal")
     st.markdown(
         "**Cómo leerlas:** *recall* es la proporción de compradores reales que el modelo detecta; "
         "*precisión* es la proporción de sesiones señaladas que efectivamente compran; F1 resume ambas; "
